@@ -3,7 +3,6 @@ import { GithubIcon, LinkedinIcon } from "../ui/BrandIcons";
 import { ConstellationField } from "../ui/ConstellationField";
 
 export function Footer() {
-  const year = new Date().getFullYear();
   return (
     <footer className="relative overflow-hidden border-t border-[var(--color-border)] container-px py-10">
       <ConstellationField />
