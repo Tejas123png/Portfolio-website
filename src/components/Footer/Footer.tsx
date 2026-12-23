@@ -45,9 +45,7 @@ export function Footer() {
           </a>
         </div>
 
-        <p className="font-mono text-[11px] text-[var(--color-muted-2)]">
-          © {year} Tejas · Built with React, Three.js and curiosity.
-        </p>
+        
       </div>
     </footer>
   );
