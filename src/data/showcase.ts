@@ -6,7 +6,7 @@
  */
 
 export const SHOWCASE_FILES = {
-  resume: "/showcase/files/Tejas_Tamhane_Resume_1page.pdf",
+  resume: "/showcase/files/Tejas_Tamhane_Resume.pdf",
   internshipCertificate: "/showcase/files/internship-certificate.pdf",
 } as const;
 

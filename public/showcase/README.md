@@ -4,7 +4,7 @@ Keep all files and images you want to display or offer for download on the portf
 
 ## `files/` (Documents & PDFs)
 Place these PDFs in `public/showcase/files/`:
-- `Tejas_Tamhane_Resume_1page.pdf` — Used by the Navbar and Contact Resume download buttons
+- `Tejas_Tamhane_Resume.pdf` — Used by the Navbar and Contact Resume download buttons
 - `internship-certificate.pdf` — Used by Experience → View Completion Certificate
 
 ## `images/` (Screenshots & Visuals)
